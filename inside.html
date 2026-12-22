@@ -7,6 +7,39 @@
 <title>Inside the Horizon — Giada Caneva Santoro</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380;0,9..144,560;1,9..144,420;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/hero.css?v=20261123f">
+<style>
+/* this page only */
+.net-wrap{ aspect-ratio:760/600; }
+.net-leaf:hover, .net-leaf:focus-visible{ z-index:5; }
+.net-leaf-text{ padding:4px 7px; border-radius:7px; background:rgba(6,7,11,.86); }
+.net-cat-lin{ font-family:"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Noto Sans SC","Microsoft YaHei",sans-serif; font-size:17px; letter-spacing:0; }
+.net-eq{ white-space:nowrap; }
+.net-eq sub{ font-size:.72em; line-height:0; }
+.net-leaf-photo .net-leaf-text{ width:250px; max-width:none; }
+.net-leaf-photo img{ display:block; width:100%; height:auto; border-radius:5px; margin-bottom:6px; }
+@media (max-width:1040px){
+  .net-leaf-photo .net-leaf-text{ width:210px; left:auto; right:-22px; transform:none; }
+}
+@media (max-width:620px){
+  .horizon-page{ overflow-x:clip; }
+  .net-leaf:not(.net-leaf-below):not(.net-leaf-left) .net-leaf-text{ left:auto; right:100%; margin:0 9px 0 0; text-align:right; }
+}
+
+/* will-o'-the-wisp cursor: added by the script below, mouse only */
+.wisp-on, .wisp-on *{ cursor:none !important; }
+.wisp{ position:fixed; left:0; top:0; z-index:100; pointer-events:none; opacity:0; transition:opacity .35s ease; mix-blend-mode:screen; }
+.wisp.is-lit{ opacity:1; }
+.wisp i{ position:absolute; left:0; top:0; display:block; border-radius:50%; will-change:transform; }
+.wisp-halo{ width:130px; height:130px; margin:-65px 0 0 -65px; background:radial-gradient(circle, rgba(110,235,220,.26), rgba(80,170,255,.09) 45%, transparent 70%); }
+.wisp-ember{ width:16px; height:16px; margin:-8px 0 0 -8px; background:radial-gradient(circle, rgba(150,255,232,.75), rgba(80,190,255,.25) 50%, transparent 72%); }
+.wisp-core{ width:18px; height:18px; margin:-9px 0 0 -9px; }
+.wisp-core::before, .wisp-core::after{ content:""; position:absolute; }
+.wisp-core::before{ left:1px; bottom:3px; width:16px; height:27px; border-radius:50% 50% 50% 50%/72% 72% 28% 28%; background:radial-gradient(ellipse at 50% 74%, rgba(225,255,248,.95), rgba(110,240,215,.6) 38%, rgba(70,150,255,.16) 66%, transparent 76%); filter:blur(1.2px); transform-origin:50% 85%; animation:wisp-flicker 1.7s ease-in-out infinite; transition:height .2s ease; }
+.wisp-core::after{ left:6px; top:6px; width:6px; height:6px; border-radius:50%; background:#f4fffc; box-shadow:0 0 7px 2px rgba(140,255,232,.85); }
+.wisp.is-over .wisp-core::before{ height:36px; }
+@keyframes wisp-flicker{ 0%,100%{ transform:scale(1,1) rotate(-3deg); opacity:.9; } 30%{ transform:scale(.88,1.16) rotate(4deg); opacity:1; } 60%{ transform:scale(1.08,.9) rotate(-5deg); opacity:.75; } 80%{ transform:scale(.94,1.1) rotate(3deg); opacity:.95; } }
+@media (prefers-reduced-motion: reduce){ .wisp-core::before{ animation:none; } .wisp-ember{ display:none !important; } }
+</style>
 </head>
 <body>
 <div class="hero-page horizon-page">
@@ -23,7 +56,7 @@
     <p class="horizon-eyebrow">a few things, quietly</p>
 
     <div class="net-wrap">
-      <svg class="net-svg" viewBox="0 0 760 480" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <svg class="net-svg" viewBox="0 0 760 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
         <circle class="net-center" cx="400" cy="205" r="3.5"/>
 
         <path pathLength="1" class="net-branch" d="M400,205 Q390,140 398,90" stroke="#8fd8ff" style="--d:.1s"/>
@@ -51,6 +84,14 @@
         <path pathLength="1" class="net-branch" d="M400,205 Q428,270 425,335" stroke="#f29ac0" style="--d:0.2s"/>
         <path pathLength="1" class="net-twig" d="M425,335 Q418,382 398,418" stroke="#f29ac0" style="--d:.55s"/>
         <circle class="net-node" cx="425" cy="335" r="3" stroke="#f29ac0" style="--d:.32s"/>
+
+        <path pathLength="1" class="net-branch" d="M400,205 Q480,300 600,375" stroke="#f0d878" style="--d:0.22s"/>
+        <path pathLength="1" class="net-twig" d="M600,375 Q640,358 676,362" stroke="#f0d878" style="--d:.6s"/>
+        <circle class="net-node" cx="600" cy="375" r="3" stroke="#f0d878" style="--d:.38s"/>
+
+        <path pathLength="1" class="net-branch" d="M400,205 Q350,320 300,425" stroke="#7fe9e0" style="--d:0.25s"/>
+        <path pathLength="1" class="net-twig" d="M300,425 Q280,470 272,506" stroke="#7fe9e0" style="--d:.6s"/>
+        <circle class="net-node" cx="300" cy="425" r="3" stroke="#7fe9e0" style="--d:.38s"/>
 
         <path pathLength="1" class="net-decor-twig" style="--d:1.300s;stroke-width:0.77;opacity:0.32" d="M398.0,90.0 Q393.3,54.6 367.4,29.9" stroke="#8fd8ff"/>
         <path pathLength="1" class="net-decor-twig" style="--d:1.345s;stroke-width:0.69;opacity:0.33" d="M398.0,90.0 Q390.4,50.1 359.0,24.5" stroke="#8fd8ff"/>
@@ -137,64 +178,102 @@
         <circle class="net-spark" cx="409.6" cy="397.0" r="1.93" fill="#f29ac0" style="--d:1.775s"/>
         <circle class="net-spark" cx="394.6" cy="397.3" r="2.04" fill="#f29ac0" style="--d:1.820s"/>
         <circle class="net-spark" cx="385.8" cy="384.8" r="1.12" fill="#f29ac0" style="--d:1.865s"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.300s;stroke-width:0.83;opacity:0.44" d="M600.0,375.0 Q640.3,367.0 669.7,350.3" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.345s;stroke-width:0.73;opacity:0.47" d="M600.0,375.0 Q635.8,377.6 662.2,363.9" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.390s;stroke-width:0.70;opacity:0.33" d="M600.0,375.0 Q629.7,379.8 654.1,382.2" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.435s;stroke-width:0.56;opacity:0.45" d="M600.0,375.0 Q639.8,395.3 675.8,402.9" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.480s;stroke-width:0.80;opacity:0.36" d="M600.0,375.0 Q627.9,383.6 639.8,405.1" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.525s;stroke-width:0.84;opacity:0.41" d="M600.0,375.0 Q628.8,407.8 646.2,439.1" stroke="#f0d878"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.570s;stroke-width:0.84;opacity:0.46" d="M600.0,375.0 Q617.6,416.5 638.2,447.2" stroke="#f0d878"/>
+        <circle class="net-spark" cx="669.7" cy="350.3" r="1.97" fill="#f0d878" style="--d:1.550s"/>
+        <circle class="net-spark" cx="662.2" cy="363.9" r="1.16" fill="#f0d878" style="--d:1.595s"/>
+        <circle class="net-spark" cx="654.1" cy="382.2" r="1.27" fill="#f0d878" style="--d:1.640s"/>
+        <circle class="net-spark" cx="675.8" cy="402.9" r="1.19" fill="#f0d878" style="--d:1.685s"/>
+        <circle class="net-spark" cx="639.8" cy="405.1" r="1.27" fill="#f0d878" style="--d:1.730s"/>
+        <circle class="net-spark" cx="646.2" cy="439.1" r="1.73" fill="#f0d878" style="--d:1.775s"/>
+        <circle class="net-spark" cx="638.2" cy="447.2" r="1.35" fill="#f0d878" style="--d:1.820s"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.300s;stroke-width:0.52;opacity:0.38" d="M300.0,425.0 Q322.2,443.9 330.0,466.8" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.345s;stroke-width:0.61;opacity:0.45" d="M300.0,425.0 Q319.1,459.5 329.4,490.1" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.390s;stroke-width:0.52;opacity:0.48" d="M300.0,425.0 Q300.6,460.3 308.5,488.2" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.435s;stroke-width:0.78;opacity:0.38" d="M300.0,425.0 Q302.0,468.9 286.5,501.8" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.480s;stroke-width:0.83;opacity:0.36" d="M300.0,425.0 Q298.0,451.5 285.3,469.5" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.525s;stroke-width:0.62;opacity:0.41" d="M300.0,425.0 Q273.6,461.5 247.7,487.8" stroke="#7fe9e0"/>
+        <path pathLength="1" class="net-decor-twig" style="--d:1.570s;stroke-width:0.80;opacity:0.34" d="M300.0,425.0 Q266.0,448.3 245.4,475.2" stroke="#7fe9e0"/>
+        <circle class="net-spark" cx="330.0" cy="466.8" r="1.65" fill="#7fe9e0" style="--d:1.550s"/>
+        <circle class="net-spark" cx="329.4" cy="490.1" r="1.53" fill="#7fe9e0" style="--d:1.595s"/>
+        <circle class="net-spark" cx="308.5" cy="488.2" r="1.07" fill="#7fe9e0" style="--d:1.640s"/>
+        <circle class="net-spark" cx="286.5" cy="501.8" r="1.63" fill="#7fe9e0" style="--d:1.685s"/>
+        <circle class="net-spark" cx="285.3" cy="469.5" r="1.81" fill="#7fe9e0" style="--d:1.730s"/>
+        <circle class="net-spark" cx="247.7" cy="487.8" r="1.83" fill="#7fe9e0" style="--d:1.775s"/>
+        <circle class="net-spark" cx="245.4" cy="475.2" r="2.00" fill="#7fe9e0" style="--d:1.820s"/>
       </svg>
 
       <div class="net-labels">
-        <span class="net-cat" style="left:52.37%;top:3.5%;">Music</span>
-        <span class="net-cat" style="left:33.95%;top:70.8%;">Books</span>
-        <span class="net-cat" style="left:63.8%;top:30.5%;">Art</span>
-        <span class="net-cat" style="left:38.42%;top:24.58%;">Poems</span>
-        <span class="net-cat" style="left:68.42%;top:75.42%;">Architecture</span>
+        <span class="net-cat" style="left:52.37%;top:2.80%;">Music</span>
+        <span class="net-cat" style="left:33.95%;top:56.64%;">Books</span>
+        <span class="net-cat" style="left:63.8%;top:24.40%;">Art</span>
+        <span class="net-cat" style="left:38.42%;top:19.66%;">Poems</span>
+        <span class="net-cat" style="left:69.74%;top:71.67%;">Architecture</span>
+        <span class="net-cat" style="left:80.00%;top:58.33%;">Places</span>
+        <span class="net-cat net-cat-lin" lang="zh" style="left:43.42%;top:71.33%;">粦</span>
 
-        <a class="net-leaf net-leaf-below" style="left:44.47%;top:10.4%;--dot:#8fd8ff;--d:2.3s" href="https://www.youtube.com/watch?v=4_7zkXv17QE" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:44.47%;top:8.32%;--dot:#8fd8ff;--d:2.3s" href="https://www.youtube.com/watch?v=4_7zkXv17QE" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>Candela</b>Buena Vista Social Club</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:51.05%;top:10.4%;--dot:#8fd8ff;--d:2.36s" href="https://www.youtube.com/watch?v=ufS9fROh6Z4" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:51.05%;top:8.32%;--dot:#8fd8ff;--d:2.36s" href="https://www.youtube.com/watch?v=ufS9fROh6Z4" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>Mambeando</b>Onda Vaga</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:58.16%;top:10.4%;--dot:#8fd8ff;--d:2.42s" href="https://www.youtube.com/watch?v=civuoU_NE38" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:58.16%;top:8.32%;--dot:#8fd8ff;--d:2.42s" href="https://www.youtube.com/watch?v=civuoU_NE38" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>The Pot</b>Tool</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:64.74%;top:10.4%;--dot:#8fd8ff;--d:2.48s" href="https://www.youtube.com/watch?v=cXGSKEjR6_U" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:64.74%;top:8.32%;--dot:#8fd8ff;--d:2.48s" href="https://www.youtube.com/watch?v=cXGSKEjR6_U" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>She</b>Green Day</span>
         </a>
 
-        <span class="net-leaf net-leaf-placeholder" style="left:30.92%;top:62.9%;--d:2.5s">
+        <span class="net-leaf net-leaf-placeholder" style="left:30.92%;top:50.32%;--d:2.5s">
           <span class="net-leaf-text"><b>a book</b>coming soon</span>
         </span>
 
-        <a class="net-leaf net-leaf-below" style="left:25.79%;top:26.67%;--dot:#8fe0b0;--d:2.56s" href="https://primoverso.ru/stihi-russkie/stihi-pasternaka/stihi10332.shtml" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:25.79%;top:21.34%;--dot:#8fe0b0;--d:2.56s" href="https://primoverso.ru/stihi-russkie/stihi-pasternaka/stihi10332.shtml" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="width:max-content;max-width:170px;"><b lang="ru">Счастье</b>Boris Pasternak, 1915</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:28.58%;top:14.29%;--dot:#8fe0b0;--d:2.62s" href="https://www.poetryfoundation.org/poems/42861/in-goyas-greatest-scenes-we-seem-to-see-" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:28.58%;top:11.43%;--dot:#8fe0b0;--d:2.62s" href="https://www.poetryfoundation.org/poems/42861/in-goyas-greatest-scenes-we-seem-to-see-" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="top:auto;bottom:100%;margin:0 0 8px;width:max-content;max-width:180px;"><b>In Goya&rsquo;s Greatest Scenes We Seem to See</b>Lawrence Ferlinghetti, 1958</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:27.71%;top:38.88%;--dot:#8fe0b0;--d:2.68s" href="http://www.sternenfall.de/Rilke--Gedichte_und_Texte_aus_dem_Nachla0337_1906-1926--Vier_Entw0374rfe--Komm_du.html" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:27.71%;top:31.10%;--dot:#8fe0b0;--d:2.68s" href="http://www.sternenfall.de/Rilke--Gedichte_und_Texte_aus_dem_Nachla0337_1906-1926--Vier_Entw0374rfe--Komm_du.html" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="width:max-content;max-width:170px;"><b lang="de">Komm du, du letzter, den ich anerkenne</b>Rainer Maria Rilke, 1926</span>
         </a>
 
-        <a class="net-leaf net-leaf-below" style="left:52.37%;top:87.08%;--dot:#f29ac0;--d:2.6s" href="https://www.loc.gov/pictures/search/?q=mrg&amp;sp=2&amp;st=gallery" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:52.37%;top:69.66%;--dot:#f29ac0;--d:2.6s" href="https://www.loc.gov/pictures/search/?q=mrg&amp;sp=2&amp;st=gallery" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="width:max-content;max-width:170px;"><b>Roadside America</b>John Margolies</span>
         </a>
 
-        <a class="net-leaf" style="left:73.95%;top:35.4%;--dot:#ffb37a;--d:2.44s" href="https://louisiana.dk/en/exhibition/sophie-calle/" target="_blank" rel="noopener">
+        <a class="net-leaf" style="left:73.95%;top:28.32%;--dot:#ffb37a;--d:2.44s" href="https://louisiana.dk/en/exhibition/sophie-calle/" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>Sophie Calle</b>Louisiana Museum</span>
         </a>
-        <a class="net-leaf net-leaf-below" style="left:72.1%;top:54.6%;--dot:#ffb37a;--d:2.5s" href="https://www.sothebys.com/en/artists/francoise-gilot" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:72.1%;top:43.68%;--dot:#ffb37a;--d:2.5s" href="https://www.sothebys.com/en/artists/francoise-gilot" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>Fran&ccedil;oise Gilot</b>Sotheby&rsquo;s</span>
         </a>
 
-        <a class="net-leaf net-leaf-left" style="left:79.49%;top:39.48%;--dot:#ffb37a;--d:2.56s" href="https://publicdomainreview.org/collection/marian-wawrzeniecki/" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-left" style="left:79.49%;top:31.58%;--dot:#ffb37a;--d:2.56s" href="https://publicdomainreview.org/collection/marian-wawrzeniecki/" target="_blank" rel="noopener">
           <span class="net-leaf-text"><b>Marian Wawrzeniecki</b>Public Domain Review</span>
         </a>
 
-        <a class="net-leaf net-leaf-below" style="left:79.49%;top:56.94%;--dot:#ffb37a;--d:2.62s" href="https://www.nga.gov/artworks/54087-second-day-creation" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:79.49%;top:45.55%;--dot:#ffb37a;--d:2.62s" href="https://www.nga.gov/artworks/54087-second-day-creation" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="width:max-content;max-width:130px;"><b lang="it">Il secondo giorno della creazione</b>M. C. Escher, 1925</span>
         </a>
 
-        <a class="net-leaf net-leaf-below" style="left:76.66%;top:27.71%;--dot:#ffb37a;--d:2.68s" href="https://www.nga.gov/artworks/33253-laocoon" target="_blank" rel="noopener">
+        <a class="net-leaf net-leaf-below" style="left:76.66%;top:22.17%;--dot:#ffb37a;--d:2.68s" href="https://www.nga.gov/artworks/33253-laocoon" target="_blank" rel="noopener">
           <span class="net-leaf-text" style="top:auto;bottom:100%;margin:0 0 8px;width:max-content;max-width:180px;"><b>Laoco&ouml;n</b>El Greco, c. 1610&ndash;14</span>
         </a>
+
+        <a class="net-leaf net-leaf-below net-leaf-photo" style="left:88.95%;top:60.33%;--dot:#f0d878;--d:2.64s" href="https://commons.wikimedia.org/wiki/File:Gegengol_in_Greater_Khingan_forest2017.jpg" target="_blank" rel="noopener">
+          <span class="net-leaf-text"><img src="assets/img/gegengol-khingan.jpg" width="720" height="480" alt="Autumn larch forest below low hills at dusk, with the moon in a pink and violet sky"><b>Gegengol, Greater Khingan</b>Photo: Charlie fong<br>CC BY-SA 4.0</span>
+        </a>
+
+        <span class="net-leaf net-leaf-below" tabindex="0" style="left:35.79%;top:84.33%;--dot:#7fe9e0;--d:2.7s">
+          <span class="net-leaf-text" style="width:max-content;max-width:240px;"><b class="net-eq">PH<sub>3</sub>, P<sub>2</sub>H<sub>4</sub>, CH<sub>4</sub> + O<sub>2</sub> &rarr; <i>h&nu;</i></b><i>ignis fatuus</i></span>
+        </span>
       </div>
     </div>
   </div>
@@ -252,6 +331,51 @@
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && open) setOpen(false);
   });
+})();
+</script>
+<script>
+/* will-o'-the-wisp cursor. The bright point is exactly where the mouse is; the glow drifts after it. */
+(function(){
+  if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var el = document.createElement('div');
+  el.className = 'wisp'; el.setAttribute('aria-hidden','true');
+  var N = 7, parts = [], x = 0, y = 0, lit = false, raf = 0;
+  function add(cls){ var i = document.createElement('i'); i.className = cls; el.appendChild(i); return i; }
+  var halo = {el:add('wisp-halo'), x:0, y:0};
+  for (var k = N; k > 0; k--) parts.unshift({el:add('wisp-ember'), x:0, y:0});
+  var core = add('wisp-core');
+  document.body.appendChild(el);
+  function put(e, px, py, s){ e.style.transform = 'translate(' + px.toFixed(1) + 'px,' + py.toFixed(1) + 'px) scale(' + s + ')'; }
+  function frame(t){
+    raf = 0;
+    if (calm.matches){ put(halo.el, x, y, 1); return; }
+    halo.x += (x - halo.x) * .09; halo.y += (y - halo.y) * .09;
+    put(halo.el, halo.x + Math.sin(t/900)*7, halo.y - 6 + Math.cos(t/700)*6, (1 + Math.sin(t/420)*.07).toFixed(3));
+    var px = x, py = y;
+    for (var i = 0; i < N; i++){
+      var p = parts[i], f = .34 - i*.028;
+      p.x += (px - p.x) * f; p.y += (py - p.y) * f;
+      put(p.el, p.x + Math.sin(t/480 + i*1.3)*(1 + i*.9), p.y - i*2.2 + Math.cos(t/560 + i)*(1 + i*.6), (1 - i*.1).toFixed(2));
+      px = p.x; py = p.y;
+    }
+    if (lit) raf = requestAnimationFrame(frame);
+  }
+  function off(){ lit = false; el.classList.remove('is-lit'); document.documentElement.classList.remove('wisp-on'); }
+  window.addEventListener('pointermove', function(e){
+    if (e.pointerType !== 'mouse'){ if (lit) off(); return; }
+    x = e.clientX; y = e.clientY;
+    if (!lit){
+      lit = true; halo.x = x; halo.y = y;
+      parts.forEach(function(p){ p.x = x; p.y = y; });
+      el.classList.add('is-lit'); document.documentElement.classList.add('wisp-on');
+    }
+    put(core, x, y, 1);
+    el.classList.toggle('is-over', !!(e.target.closest && e.target.closest('a,button,.net-leaf')));
+    if (!raf) raf = requestAnimationFrame(frame);
+  }, {passive:true});
+  document.documentElement.addEventListener('mouseleave', off);
+  window.addEventListener('blur', off);
 })();
 </script>
 <script data-goatcounter="https://giadacanevasantoro.goatcounter.com/count"
